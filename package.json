@@ -1,0 +1,49 @@
+{
+  "name": "playwright-cucumber-ts",
+  "version": "1.0.0",
+  "description": "E2E test automation with Playwright, TypeScript, and Cucumber",
+  "scripts": {
+    "test:auth": "node scripts/prepare-reports.js && node scripts/run-cucumber.js tests/features/ui/Authentication.feature",
+    "test:ui": "node scripts/prepare-reports.js && node scripts/run-cucumber.js tests/features/ui/Authentication.feature tests/features/ui/PaymentPlan.feature --tags @ui",
+    "test:api": "node scripts/prepare-reports.js && node scripts/run-cucumber.js tests/features/api --tags @api",
+    "test:integration": "node scripts/prepare-reports.js && node scripts/run-cucumber.js tests/features/integration/checkout-flow.feature tests/features/integration/order-placement.feature --tags @integration",
+    "test:all": "node scripts/prepare-reports.js && node scripts/run-cucumber.js tests/features/ui/Authentication.feature tests/features/ui/PaymentPlan.feature tests/features/api tests/features/integration/checkout-flow.feature tests/features/integration/order-placement.feature",
+    "test:smoke": "node scripts/prepare-reports.js && node scripts/run-cucumber.js tests/features/ui/Authentication.feature tests/features/ui/PaymentPlan.feature tests/features/api tests/features/integration/checkout-flow.feature tests/features/integration/order-placement.feature --tags @smoke",
+    "test:ci": "node scripts/prepare-reports.js && node scripts/run-cucumber.js tests/features/ui/Authentication.feature tests/features/ui/PaymentPlan.feature tests/features/api tests/features/integration/checkout-flow.feature tests/features/integration/order-placement.feature --tags not @wip",
+    "test:nightly": "node scripts/prepare-reports.js && node scripts/run-cucumber.js tests/features --tags \"@regression and not @flaky and not @wip\"",
+    "audit:tags": "node scripts/audit-tags.js",
+    "test:dev": "set TEST_ENV=dev&& npm run test:all",
+    "test:qa": "set TEST_ENV=qa&& npm run test:all",
+    "test:v2": "set TEST_ENV=V2&& npm run test:all",
+    "test:prod": "set TEST_ENV=prod&& npm run test:all",
+    "report:cucumber": "node scripts/prepare-reports.js && node scripts/run-cucumber.js tests/features/**/*.feature",
+    "trace:latest": "node scripts/open-latest-trace.js",
+    "report:qualityhub": "node scripts/send-qualityhub-results.js",
+    "playwright:ui": "node scripts/explain-playwright-test-runner.js",
+    "playwright:api": "node scripts/explain-playwright-test-runner.js",
+    "playwright:all": "node scripts/explain-playwright-test-runner.js",
+    "triage": "tsx triage/index.mts",
+    "triage:smoke": "tsx triage/index.mts tests/features --tags @smoke",
+    "triage:nightly": "tsx triage/index.mts tests/features --tags \"@regression and not @wip\"",
+    "triage:typecheck": "tsc -p triage/tsconfig.json"
+  },
+  "devDependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.327",
+    "@cucumber/cucumber": "^10.0.0",
+    "@playwright/test": "^1.62.1",
+    "@types/adm-zip": "^0.5.8",
+    "@types/mssql": "^12.3.2",
+    "@types/node": "^20.0.0",
+    "adm-zip": "^0.6.1",
+    "cucumber-html-reporter": "^5.0.0",
+    "dotenv": "^16.0.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "winston": "^3.19.0",
+    "zod": "^4.6.7"
+  },
+  "dependencies": {
+    "mssql": "^12.8.4"
+  }
+}

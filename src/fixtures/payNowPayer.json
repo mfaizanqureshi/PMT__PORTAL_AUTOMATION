@@ -1,0 +1,78 @@
+{
+  "common": {
+    "emailDomain": "example.com",
+    "firstName": "Test",
+    "lastName": "Automation",
+    "address1": "1 Test Street",
+    "identificationType": "Passport",
+    "identificationNumber": "A1234567",
+    "identificationImage": "src/fixtures/dummy-id.png",
+    "identificationExpiryMonths": 1
+  },
+  "countries": {
+    "Pakistan": {
+      "state": "Punjab",
+      "city": "Lahore",
+      "postal": "54000",
+      "phone": "+923001234567"
+    },
+    "India": {
+      "state": "Maharashtra",
+      "city": "Mumbai",
+      "postal": "400001",
+      "phone": "+919876543210"
+    },
+    "United Kingdom": {
+      "state": "England",
+      "city": "London",
+      "postal": "SW1A 1AA",
+      "phone": "+447911123456"
+    },
+    "United States": {
+      "state": "New York",
+      "city": "New York",
+      "postal": "10001",
+      "phone": "+12125551234"
+    },
+    "China": {
+      "state": "Beijing",
+      "city": "Beijing",
+      "postal": "100000",
+      "phone": "+8613812345678"
+    },
+    "Singapore": {
+      "state": "Singapore",
+      "city": "Singapore",
+      "postal": "018956",
+      "phone": "+6581234567"
+    },
+    "Canada": {
+      "state": "Ontario",
+      "city": "Ottawa",
+      "postal": "K1N 6N5",
+      "phone": "+16135550123"
+    },
+    "Malaysia": {
+      "state": "Selangor",
+      "city": "Shah Alam",
+      "postal": "40000",
+      "phone": "+60123456789"
+    },
+    "Philippines": {
+      "state": "Metro Manila",
+      "city": "Manila",
+      "postal": "1000",
+      "phone": "+639171234567"
+    },
+    "Vietnam": {
+      "state": "Ho Chi Minh City",
+      "city": "Ho Chi Minh",
+      "postal": "700000",
+      "phone": "+84912345678"
+    }
+  },
+  "student": {
+    "firstStudentId": "1000000001",
+    "paymentInformation": "Tuition and Fees"
+  }
+}

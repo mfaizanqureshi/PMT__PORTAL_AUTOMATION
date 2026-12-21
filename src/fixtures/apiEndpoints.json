@@ -1,0 +1,57 @@
+{
+  "account": {
+    "login": {
+      "method": "POST",
+      "path": "/v2/Account/Login",
+      "body": {
+        "userEmail": "string",
+        "password": "string",
+        "c": ""
+      }
+    },
+    "authenticate": {
+      "method": "POST",
+      "path": "/v2/Account/Authenticate",
+      "body": {
+        "userEmail": "string",
+        "password": "string",
+        "c": "string"
+      }
+    },
+    "register": {
+      "method": "POST",
+      "path": "/v2/Account/Register",
+      "body": {
+        "id": "",
+        "firstName": "QA",
+        "lastName": "Automation",
+        "email": "",
+        "password": "TestPass@123",
+        "phoneNumber": "4165551234",
+        "phoneCodeId": "1",
+        "twoFactor_Email": false,
+        "twoFactor_Phone": false,
+        "instituteIds": [8606]
+      },
+      "validationFields": ["phoneNumber", "email", "firstName", "lastName"]
+    },
+    "user": {
+      "method": "GET",
+      "path": "/v2/Account/User"
+    }
+  },
+  "invalidPhoneNumberPayloads": [
+    "abc-def-ghij",
+    "123!@#$%^&*()",
+    "<script>alert(1)</script>",
+    "0000000000000000000000000000",
+    "' OR '1'='1"
+  ],
+  "sqlInjectionPayloads": [
+    "' OR '1'='1",
+    "'; DROP TABLE Users;--",
+    "admin'--",
+    "\" OR \"\"=\"",
+    "' UNION SELECT NULL,NULL,NULL--"
+  ]
+}

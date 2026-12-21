@@ -1,0 +1,102 @@
+[
+  {
+    "country": "Pakistan",
+    "currency": "PKR",
+    "options": [
+      "Bank Transfer in US Dollar (USD)",
+      "Visa - Debit or Credit in PKR",
+      "Mastercard - Debit or Credit in PKR"
+    ]
+  },
+  {
+    "country": "India",
+    "currency": "INR",
+    "options": [
+      "Bank Transfer in Indian Rupee (INR)",
+      "Visa - Debit or Credit in INR",
+      "Mastercard - Debit or Credit in INR"
+    ]
+  },
+  {
+    "country": "United Kingdom",
+    "currency": "GBP",
+    "options": [
+      "Bank Transfer in British Pound (GBP)",
+      "Trustly Bank Transfer in British Pound (GBP)",
+      "Visa - Debit or Credit in GBP",
+      "Mastercard - Debit or Credit in GBP",
+      "PayPal"
+    ]
+  },
+  {
+    "country": "United States",
+    "currency": "USD",
+    "options": [
+      "Bank Transfer in US Dollar (USD)",
+      "Mastercard - Debit or Credit in USD",
+      "Visa - Debit or Credit in USD"
+    ]
+  },
+  {
+    "country": "China",
+    "currency": "CNY",
+    "options": [
+      "国内银行间人民币转账Domestic Transfer (RMB)",
+      "中国银联在线支付 UnionPay Online Payment",
+      "支付宝 Alipay Online Payment",
+      "微信支付 WeChat Pay",
+      "Visa Debit/Credit",
+      "万事达 Mastercard: Debit/Credit"
+    ]
+  },
+  {
+    "country": "Singapore",
+    "currency": "SGD",
+    "options": [
+      "Bank Transfer in Singapore Dollar (SGD)",
+      "Visa - Debit or Credit in SGD",
+      "Mastercard - Debit or Credit in SGD",
+      "PayPal"
+    ]
+  },
+  {
+    "country": "Canada",
+    "currency": "CAD",
+    "options": [
+      "Online Bill Payment",
+      "Bank Transfer in Canadian Dollars (CAD)",
+      "Visa - Debit or Credit in CAD",
+      "Mastercard - Debit or Credit in CAD",
+      "AMEX - American Express in CAD",
+      "PayPal"
+    ]
+  },
+  {
+    "country": "Malaysia",
+    "currency": "MYR",
+    "options": [
+      "Bank Transfer in Malaysian Ringgit (MYR)",
+      "Visa - Debit or Credit in MYR",
+      "Mastercard - Debit or Credit in MYR"
+    ]
+  },
+  {
+    "country": "Philippines",
+    "currency": "PHP",
+    "options": [
+      "Bank Transfer in Philippine Peso (PHP)",
+      "Visa - Debit or Credit in PHP",
+      "Mastercard - Debit or Credit in PHP",
+      "PayPal"
+    ]
+  },
+  {
+    "country": "Vietnam",
+    "currency": "VND",
+    "options": [
+      "Bank Transfer in Vietnamese Dong (VND)",
+      "Visa - Debit or Credit in VND",
+      "Mastercard - Debit or Credit in VND"
+    ]
+  }
+]

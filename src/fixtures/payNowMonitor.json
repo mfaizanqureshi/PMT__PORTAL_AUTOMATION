@@ -1,0 +1,10 @@
+{
+  "ignoredHosts": [
+    "livechatinc.com",
+    "google.com",
+    "gstatic.com",
+    "googletagmanager.com",
+    "cloudflareinsights.com",
+    "doubleclick.net"
+  ]
+}

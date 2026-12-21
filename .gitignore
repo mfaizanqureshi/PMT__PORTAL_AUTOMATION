@@ -1,0 +1,38 @@
+.env
+node_modules/
+dist/
+report/
+test-results/
+playwright-report/
+
+*.log
+.idea/
+.DS_Store
+Thumbs.db
+
+*.class
+*.py[cod]
+*.jar
+target/
+TEST*.xml
+
+*.app
+*.exe
+*.war
+*.mp4
+*.tiff
+*.avi
+*.flv
+*.mov
+*.wmv
+
+# Saved browser sessions (tokens) - never commit
+.auth/
+
+# Local run counters (student ID)
+.state/
+
+# Runtime-generated transaction and student records
+test-data/instantReferenceIds.json
+test-data/instantTransactions.json
+test-data/studentPaymentRecords.csv

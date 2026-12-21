@@ -1,0 +1,41 @@
+{
+  "baseUrl": "https://i-pay-api.paymytuition.com",
+  "signatureEndpoint": "/api/external-system/generate-signature",
+  "transactionEndpoint": "/api/external-system/transaction",
+  "xTransKey": "52ee567fd5",
+  "card": {
+    "method": "Visa",
+    "name": "MFQ Test",
+    "number": "4111111111111111",
+    "expiry": "12/27",
+    "cvv": "123"
+  },
+  "payload": {
+    "ExternalInstituteRef": "truinstant",
+    "StudentId": "VAS222248",
+    "StudentFirstName": "MFQ",
+    "StudentLastName": "Test",
+    "PayerFirstName": "MFQ",
+    "PayerLastName": "Test",
+    "PayerEmail": "MFQTEST@instantPayment.com",
+    "StudentDOB": "2000-12-01",
+    "PayerAddress1": "Test PayerAddress1",
+    "PayerAddress2": null,
+    "payerCountry": "Canada",
+    "PayerState": "Ontario",
+    "PayerCity": "Toronto",
+    "PayerPostal": "PC-101",
+    "PayerTelephoneNumber": "1234567897",
+    "StudentEmail": "MFQTEST@instantPayment.com",
+    "StudentType": "Domestic",
+    "SuccessCallBckURL": "https://www.google.com/",
+    "CancelCallBckURL": "http://www.yahoo.com/",
+    "OrderId": "8b801c73-7196-f111-97af-96ddbf80c200",
+    "PaymentType": "eps_payments",
+    "PaymentRequestObj": {
+      "PaymentAmount": "99.99"
+    },
+    "PaymentTerm": "",
+    "PaymentDestination": "International"
+  }
+}

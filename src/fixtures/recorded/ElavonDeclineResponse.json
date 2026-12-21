@@ -1,0 +1,9 @@
+{
+  "url": "https://staging-api.paymytuition.com/api/transaction/cb40dd03-336c-4121-9c72-e4bc805ccb7b/transactionV4",
+  "method": "POST",
+  "status": 400,
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"message\":\"Bad Request\",\"date\":\"10/20/2026 9:13:56 AM\",\"statusCode\":400,\"errorData\":[{\"errorCode\":402,\"errorMsg\":\"Restricted card (card invalid in this region or country)\",\"exceptionMsg\":null,\"error\":null}],\"successData\":null}",
+  "code": "62",
+  "message": "Restricted card (card invalid in this region or country)"
+}
